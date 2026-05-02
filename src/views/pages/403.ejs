@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="grey lighten-4">
+  <%- include('../partials/navbar') %>
+
+  <main class="container error-container center-align">
+    <i class="material-icons error-icon red-text text-darken-2">block</i>
+    <h3>403 - Acceso denegado</h3>
+    <p class="grey-text text-darken-1">No tienes permisos suficientes para entrar a esta página.</p>
+    <a href="/dashboard/user" class="btn blue darken-3">Volver al dashboard</a>
+  </main>
+
+  <%- include('../partials/scripts') %>
+</body>
+</html>

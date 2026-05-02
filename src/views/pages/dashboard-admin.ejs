@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <%- include('../partials/head') %>
+</head>
+<body class="grey lighten-4">
+  <%- include('../partials/navbar') %>
+
+  <main class="container page-container">
+    <div class="section flex-between">
+      <div>
+        <h4 class="blue-text text-darken-3">Dashboard administrador</h4>
+        <p class="grey-text text-darken-1">Listado de usuarios registrados en MongoDB.</p>
+      </div>
+      <a href="/signUp" class="btn blue darken-3 waves-effect waves-light">
+        <i class="material-icons left">person_add</i> Nuevo usuario
+      </a>
+    </div>
+
+    <div class="card rounded-card z-depth-2">
+      <div class="card-content table-wrapper">
+        <table class="highlight responsive-table">
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Email</th>
+              <th>Teléfono</th>
+              <th>Edad</th>
+              <th>Roles</th>
+              <th>Fecha de registro</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody">
+            <tr><td colspan="7"><div class="progress"><div class="indeterminate"></div></div></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <div id="userModal" class="modal rounded-card">
+    <div class="modal-content">
+      <h5 class="blue-text text-darken-3">Detalle del usuario</h5>
+      <div id="userDetailContent"></div>
+    </div>
+    <div class="modal-footer">
+      <a href="#!" class="modal-close waves-effect waves-green btn-flat">Cerrar</a>
+    </div>
+  </div>
+
+  <%- include('../partials/scripts') %>
+  <script src="/public/js/dashboard-admin.js"></script>
+</body>
+</html>

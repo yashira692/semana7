@@ -1,0 +1,23 @@
+<nav class="blue darken-3">
+  <div class="nav-wrapper container">
+    <a href="/dashboard/user" class="brand-logo">AuthLab</a>
+    <a href="#" data-target="mobile-nav" class="sidenav-trigger"><i class="material-icons">menu</i></a>
+    <ul id="nav-mobile" class="right hide-on-med-and-down">
+      <li class="auth-only"><a href="/dashboard/user">Usuario</a></li>
+      <li class="auth-only admin-only hide"><a href="/dashboard/admin">Admin</a></li>
+      <li class="auth-only"><a href="/profile">Mi cuenta</a></li>
+      <li class="guest-only"><a href="/signIn">SignIn</a></li>
+      <li class="guest-only"><a href="/signUp">SignUp</a></li>
+      <li class="auth-only"><a href="#" id="logoutBtn">Salir</a></li>
+    </ul>
+  </div>
+</nav>
+
+<ul class="sidenav" id="mobile-nav">
+  <li class="auth-only"><a href="/dashboard/user">Dashboard usuario</a></li>
+  <li class="auth-only admin-only hide"><a href="/dashboard/admin">Dashboard admin</a></li>
+  <li class="auth-only"><a href="/profile">Mi cuenta</a></li>
+  <li class="guest-only"><a href="/signIn">SignIn</a></li>
+  <li class="guest-only"><a href="/signUp">SignUp</a></li>
+  <li class="auth-only"><a href="#" class="logoutLink">Salir</a></li>
+</ul>
